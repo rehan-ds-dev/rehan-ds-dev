@@ -1,4 +1,3 @@
-```markdown
 # 👋 Hey, I'm Abdul Rehman Ali!
 
 ### 🤖 Aspiring AI Engineer | 🎓 BS Data Science Student | 🐍 Python Developer
@@ -110,4 +109,3 @@
 <p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
-```
