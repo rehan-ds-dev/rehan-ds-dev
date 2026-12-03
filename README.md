@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Abdul Rehman Ali!
+# 👋 Hey, I'm Rehan Ali!
 
 ### 🤖 Aspiring AI Engineer | 🎓 BS Data Science Student | 🐍 Python Developer
 
